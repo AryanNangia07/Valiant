@@ -1,0 +1,26 @@
+# Analysis
+pandas
+numpy
+scipy
+statsmodels
+
+# Charts
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
+nbconvert
+ipykernel
+
+# Market data
+yfinance
+requests
+
+# Excel models
+openpyxl
+xlsxwriter
+
+# Deck and report
+python-pptx
+python-docx

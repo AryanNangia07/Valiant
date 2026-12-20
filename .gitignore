@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+
+# Large or regenerated data
+data/raw/*
+!data/raw/.gitkeep
+
+# Office lock files
+~$*
+
+# OS
+.DS_Store
